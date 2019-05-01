@@ -2,7 +2,7 @@
 
 ## The story so far
 
-At my current assignment I have been given a role they call Infrastructure Developer which fits me perfectly. The role comes with the responsibility of a devops engineer (build pipelines, tooling etc.), a system administrator for test environments and also jumping in as a developer if needed. As a former system administrator and developer with the fetish of devops this is pretty much a perfect fit for me.
+At my current assignment I have been given a role they call Infrastructure Developer. The role comes with the responsibility of a devops engineer (build pipelines, tooling etc.), a system administrator for test environments and also jumping in as a developer if needed. As a former system administrator and developer with the fetish of devops this is pretty much a perfect fit for me.
 
 My team got involved in a very interesting project, to make our system run in "the cloud". Sounds easy enough, but since we also needed to support more than just one cloud provider. We designed a Kubernets solution for the system and started working on it.
 
